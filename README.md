@@ -1,4 +1,4 @@
-p# KV-Store: A Plain-Text Key-Value Database
+# KV-Store: A Plain-Text Key-Value Database
 
 A simple key-value store built from scratch using plain Node.js — no databases, no frameworks, no libraries. Just `fs`, a text file, and an in-memory hash index.
 
